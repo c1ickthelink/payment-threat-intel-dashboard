@@ -1,6 +1,10 @@
 # Payment Threat Intel Dashboard
 ### MITRE ATT&CK® · Financial Fraud Edition
 
+# Payment Threat Intel Dashboard
+
+![Dashboard Preview](./dashboard-preview.png)
+
 A threat analytics portfolio project tailored for financial institutions and payment platforms. Maps real-world payment fraud campaigns to the MITRE ATT&CK framework with financial impact, behavioral indicators, payment rail exposure, and regulatory compliance context.
 
 ---
